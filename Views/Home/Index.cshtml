@@ -1,0 +1,56 @@
+﻿@@model IEnumerable<TipoCambioGT.Models.TipoCambio>
+    @{
+        ViewBag.Title = "Tipos de Cambio";
+    }
+
+                       <div class="container mt-4">
+                           <h2 class="mb-3">Tipos de Cambio (Banguat)</h2>
+
+                           @if (TempData["Mensaje"] != null)
+                           {
+                               <div class="alert alert-success">@TempData["Mensaje"]</div>
+                           }
+
+                           @*<a href="@Url.Action("Actualizar", "TipoCambio")" class="btn btn-primary mb-3">Actualizar desde Banguat</a>
+
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Fecha</th>
+                    <th>Moneda</th>
+                    <th>Cambio</th>
+                    <th>Fecha Creación</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.Fecha.ToShortDateString()</td>
+                            <td>@item.Moneda</td>
+                            <td>@item.Cambio</td>
+                            <td>@item.FechaCreacion</td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="4" class="text-center text-muted">No hay registros disponibles</td>
+                    </tr>
+                }
+            </tbody>
+
+        </table>*@
+                           <a href="@Url.Action("ActualizarRango", "TipoCambio")" class="btn btn-success mb-3">
+                               Actualizar Tipo de Cambio Julio 2025
+                           </a>
+
+                           @if (TempData["Mensaje"] != null)
+                           {
+                               <div class="alert alert-info">@TempData["Mensaje"]</div>
+                           }
+
+                       </div>
